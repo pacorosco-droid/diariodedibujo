@@ -1,0 +1,6 @@
+{
+  "name": "Diario Creativo en Apuros",
+  "description": "Un hermoso estudio de pintura digital y diario creativo, con papel de fondo vintage, pinceles personalizables y capas avanzadas para artistas en busca de inspiración.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
